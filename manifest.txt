@@ -1,0 +1,14 @@
+total 158208
+drwxr-xr-x  2 runner runner     4096 Dec  3 19:40 .
+drwxr-xr-x 13 runner runner     4096 Dec  3 19:40 ..
+-rw-r--r--  1 runner runner 33554432 Dec  3 19:40 apk.part.00
+-rw-r--r--  1 runner runner 33554432 Dec  3 19:40 apk.part.01
+-rw-r--r--  1 runner runner 33554432 Dec  3 19:40 apk.part.02
+-rw-r--r--  1 runner runner 33554432 Dec  3 19:40 apk.part.03
+-rw-r--r--  1 runner runner 27775472 Dec  3 19:40 apk.part.04
+-rw-r--r--  1 runner runner        0 Dec  3 19:40 manifest.txt
+3ddad167a76e5d39666a6f0d24336f952f08efe198f82d4471b0ae3187cf9b1a  parts/apk.part.00
+914298f13b221686d1fb0716d12a5fa7ec19d8b1f85a2235abc642697af3228d  parts/apk.part.01
+a2ba51335276d34f249219c9c7373a7ceaed06d1e4620c099bce6a658e610294  parts/apk.part.02
+0d2cc1ba9a06f27cb5ae6d3af87cb69e97a4ec169219eb498835b7629d835c17  parts/apk.part.03
+db9401815bf40ad29f7826a2feeb896ecc5e90749bf14f11850a395b0b91508d  parts/apk.part.04
