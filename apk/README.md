@@ -1,11 +1,12 @@
-# githup v1.2.20（合并版 · 含 AI 引擎）
+# githup v1.2.21（统一发放底座包）
 
-本目录不再放 APK：含内核的包约 154 MB，超过 GitHub Contents API 的 100MB 上限。
+本版三库统一发放由 `Buwrt/githup-release` 构建的同一枚官方签名底座 APK。
+包约 1.3MB，可直接放进本仓库 `apk/` 文件树，不再需要 154MB 合并包的 `.url` 指针。
 
-正式安装包在 Release：
-https://github.com/Buwrt/2/releases/download/v1.2.20-merged/githup-v1.2.20.apk
+正式安装包（与另两库同字节）：
+https://github.com/Buwrt/2/releases/download/v1.2.21/githup-v1.2.21.apk
 
-SHA-256 `aede67d19a53df1270df21bd3ee409f2028639a66ee24476df5b5d099dc0f640`
+SHA-256 `29057da9b156b2a217f0ea6eb3c611557226f1c52b21ce4b78d521959b40da16`
 
-桌面只有一个 `githup` 图标：GitHub 客户端与 AI 面板同屏共存。
-首次进入 githup AI 需展开 41426 个引擎文件，请耐心等进度走完；随后在 AI 界面里配置 DeepSeek API Key 即可对话。
+注意：本版发放的是**底座包，不含 AI 引擎**；`harness/` 等引擎源码仍完整保留在仓库，
+只是本版没有为它单独出合并 APK。
