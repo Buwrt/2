@@ -6,7 +6,7 @@
 正式安装包（与另两库同字节）：
 https://github.com/Buwrt/2/releases/download/v1.2.21/githup-v1.2.21.apk
 
-SHA-256 `29057da9b156b2a217f0ea6eb3c611557226f1c52b21ce4b78d521959b40da16`
+SHA-256 `d8465057443a7a2e93d4136a1f8dfab3e251f71069704685d666697609a4229f`
 
 注意：本版发放的是**底座包，不含 AI 引擎**；`harness/` 等引擎源码仍完整保留在仓库，
 只是本版没有为它单独出合并 APK。
